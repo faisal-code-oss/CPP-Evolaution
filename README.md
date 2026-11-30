@@ -15,7 +15,7 @@ A dynamic Linked List system built from scratch in C++ to manage user identity r
 * **Memory Efficiency:** Chose optimal data types (such as `short` for age) to keep the memory footprint minimal.
 
 ## 📂 The Journey So Far (Basics & Foundations)
-* **`Array-School.cpp`** — Working with arrays and structured data storage.
+* **`Array-School.cpp`** — Working with arrays and loops and conditions.
 * **`Digital Clock.cpp`** — Time simulation logic using loops.
 * **`Calculater.cpp`** — Arithmetic operations and handling user input.
 * **`forNestedLoop#050.cpp`** — Mastering nested iterations.
