@@ -9,7 +9,7 @@ public:
     NodeIdentity* next = nullptr;
     
   NodeIdentity() : name(""), age(0), balance(0) {};
-  NodeIdentity(string user, int old, double amount) {
+  NodeIdentity(string user, short old, double amount) {
      name = user; age = old; balance = amount;
   } 
 };
@@ -50,4 +50,5 @@ int main() {
     Dentity.append("Ahmed", 22, 5000.90);
     Dentity.append("Omar", 30, 60000.00);
     Dentity.displayIdentity();
+    return 0;
 }
